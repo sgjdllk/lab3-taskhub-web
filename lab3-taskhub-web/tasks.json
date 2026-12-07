@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Купити молоко",
+    "done": false,
+    "priority": "medium",
+    "deadline": null
+  },
+  {
+    "id": 2,
+    "title": "Зробити лабу",
+    "done": false,
+    "priority": "high",
+    "deadline": null
+  },
+  {
+    "id": 3,
+    "title": "Почистити клавіатуру",
+    "done": false,
+    "priority": "medium",
+    "deadline": "2026-11-20"
+  }
+]
